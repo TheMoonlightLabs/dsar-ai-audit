@@ -1,0 +1,26 @@
+{
+  "version": "1.0",
+  "service": "DSAR AI Audit",
+  "artifact_id": "art-40",
+  "pricing_model": "freemium",
+  "free_tier": {
+    "web_ui": "https://themoonlightlabs.github.io/dsar-ai-audit/ (unlimited single-applicant EU/UK GDPR, CCPA & NYC LL144 requests, 100% client-side)"
+  },
+  "paid_tiers": [
+    {
+      "tier": "B2B Recruiting & HR Compliance Pack",
+      "protocol": "x402",
+      "network": "base",
+      "asset": "USDC",
+      "price_usd": "0.005",
+      "unit": "batch_audit",
+      "description": "Batch AEDT bias-audit checklist & multi-jurisdiction DSAR response pack for HR/Legal teams"
+    },
+    {
+      "provider": "stripe",
+      "tier": "HR Compliance Team",
+      "price_usd_monthly": 39,
+      "quota": "Unlimited AEDT/GDPR audit templates & export packs"
+    }
+  ]
+}
